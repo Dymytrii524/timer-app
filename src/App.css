@@ -47,3 +47,64 @@ button {
 button:disabled {
   opacity: 0.5;
 }
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal {
+  width: min(360px, 100%);
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px 18px 18px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(17, 24, 39, 0.12);
+}
+
+.modalIcon {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  color: #38bdf8;
+  font-weight: 900;
+  font-size: 42px;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+
+.modalTitle {
+  margin: 6px 0 6px;
+  font-size: 34px;
+  font-weight: 800;
+  color: #111827;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.modalText {
+  margin: 0 0 16px;
+  color: rgba(17, 24, 39, 0.65);
+  font-size: 16px;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.modalBtn {
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: 2px solid rgba(99, 102, 241, 0.6);
+  background: rgba(99, 102, 241, 0.9);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.modalBtn:hover {
+  filter: brightness(0.96);
+}
